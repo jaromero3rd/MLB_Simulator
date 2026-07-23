@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Large generated data (fetch with fetch_baseball_data.py)
+data/cache/**/*.parquet
+
+# Trained checkpoints (train with training_players.py)
+artifacts/**/*.pt
+artifacts/**/*.png
+
+# Evaluation outputs
+evaluation_report.html
+evaluation_report.csv
+predicted_vs_*.png
+
+# OS
+.DS_Store
+Thumbs.db
